@@ -111,3 +111,8 @@ img{max-width:100%}
 .map-card{height:auto;aspect-ratio:1/1;background:#f3efe4}
 .map-card>img{object-fit:contain}
 @media(min-width:901px){.map-card{max-height:600px}}
+/* Presentación: encuadre de las fotos nuevas */
+.experience-grid .feature-large img{object-position:48% center}
+.experience-grid .feature:nth-child(2) img{object-position:center 35%}
+.experience-grid .feature:nth-child(2)>div{background:linear-gradient(rgba(10,27,22,0),rgba(10,27,22,.6) 35%,rgba(10,27,22,.9))}
+.experience-grid .feature:nth-child(2) h3{text-shadow:0 1px 12px rgba(0,0,0,.35)}
